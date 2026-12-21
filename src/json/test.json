@@ -1,76 +1,76 @@
 [
   {
-    "name": "a",
+    "name": "Sword",
     "image": "https://i.imgur.com/3jM75sk.png"
   },
 
   {
-    "name": "b",
+    "name": "Rocket",
     "image": "https://i.imgur.com/MjLthsx.png"
   },
 
   {
-    "name": "c",
+    "name": "Medkit",
     "image": "https://i.imgur.com/kQcE26q.png"
   },
 
   {
-    "name": "d",
+    "name": "Slingshot",
     "image": "https://i.imgur.com/T7bgQHc.png"
   },
 
   {
-    "name": "e",
+    "name": "Skateboard",
     "image": "https://i.imgur.com/oBtjepT.png"
   },
 
   {
-    "name": "f",
+    "name": "Boombox",
     "image": "https://i.imgur.com/yDEgUjp.png"
   },
 
   {
-    "name": "g",
+    "name": "Biograft",
     "image": "https://i.imgur.com/f42hcha.png"
   },
 
   {
-    "name": "h",
+    "name": "Hyperlaser",
     "image": "https://i.imgur.com/UXUhQlC.png"
   },
 
   {
-    "name": "i",
+    "name": "Subspace",
     "image": "https://i.imgur.com/uiIJ2Bw.png"
   },
 
   {
-    "name": "j",
+    "name": "Katana",
     "image": "https://i.imgur.com/dPndsyi.png"
   },
 
   {
-    "name": "k",
+    "name": "Shuriken",
     "image": "https://i.imgur.com/DwZFL7N.png"
   },
 
   {
-    "name": "l",
+    "name": "Vinestaff",
     "image": "https://i.imgur.com/cGR4S3a.png"
   },
 
   {
-    "name": "m",
+    "name": "Banhammer",
     "image": "https://i.imgur.com/KPxoP6E.png"
   },
 
   {
-    "name": "n",
+    "name": "Scythe",
     "image": "https://i.imgur.com/ppG1Hi8.png"
   },
 
   {
-    "name": "o",
+    "name": "Coil",
     "image": "https://i.imgur.com/Inq3ZjB.png"
   }
 ]
