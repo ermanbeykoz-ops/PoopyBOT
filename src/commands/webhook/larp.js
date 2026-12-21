@@ -100,7 +100,7 @@ module.exports = {
             {
                 value: 8,
                 match: /^(?:8|phighting)$/i,
-                message: "https://cdn.discordapp.com/attachments/1569834086728466534/1584557386721529877/hS5TlLS7kNOS4vP-.gif?ex=6b2a7590&is=6b292410&hm=529afbddf2ea8624f1f9702cd6f531db664b79b8ef9aaa0511e6dd703198d8a8&"
+                message: "please work properly and stop showing poopyhook"
             }
         ]
 
