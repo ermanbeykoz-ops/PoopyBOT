@@ -72,5 +72,50 @@
   {
     "name": "Coil",
     "image": "https://i.imgur.com/Inq3ZjB.png"
+  },
+
+  {
+    "name": "Darkheart",
+    "image": "https://i.imgur.com/E0vUNwD.png"
+  },
+
+  {
+    "name": "Firebrand",
+    "image": "https://i.imgur.com/IRtdt5f.png"
+  },
+
+  {
+    "name": "Ghostwalker",
+    "image": "https://i.imgur.com/yCuRygb.png"
+  },
+
+  {
+    "name": "Icedagger",
+    "image": "https://i.imgur.com/dCnTtRv.png"
+  },
+
+  {
+    "name": "Illumina"
+    "image": "https://i.imgur.com/m2Kz45j.png"
+  },
+
+  {
+    "name": "Venomshank"
+    "image": "https://i.imgur.com/M079nTz.png"
+  },
+
+  {
+    "name": "Windforce",
+    "image": "https://i.imgur.com/kJgQUw3.png"
+  },
+
+  {
+    "name": "Doomsekkar",
+    "image": "https://i.imgur.com/q2kDkbE.png"
+  },
+
+  {
+    "name": "Broker",
+    "image": "https://i.imgur.com/PHczzau.png"
   }
 ]
