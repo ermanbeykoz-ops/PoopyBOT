@@ -215,7 +215,7 @@ var dataGetters = {
             doopleyJSON: 'doopley',
             utdrJSON: 'utdr',
             glaggleJSON: 'glagglepedia',
-            testJSON: 'test',
+            phightingJSON: 'phighting',
             eggphraseJSON: 'eggphrases',
             autoModJSON: 'automodFilter',
             emojiJSON: getEmojis
