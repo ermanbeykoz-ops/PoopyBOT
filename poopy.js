@@ -579,7 +579,8 @@ class Poopy {
                         [4]: [poopy.json.utdrJSON.deltarune],
                         [5]: [poopy.json.utdrJSON.undertale],
                         [6]: [poopy.json.utdrJSON.undertale, poopy.json.utdrJSON.deltarune],
-                        [7]: [poopy.json.glaggleJSON]
+                        [7]: [poopy.json.glaggleJSON],
+                        [8]: [poopy.json.testJSON]
                     }
 
                     var battlingValue = data.guildData[msg.guild.id].channels[msg.channel.id].battling
