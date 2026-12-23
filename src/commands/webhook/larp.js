@@ -16,7 +16,8 @@ module.exports = {
                 { name: "Glagglepedia", value: "glagglepedia" },
                 { name: "Everything", value: "everything" },
                 { name: "Phighting", value: "phighting" },
-                { name: "Forsaken", value: "forsaken" }
+                { name: "Forsaken", value: "forsaken" },
+                { name: "Nullscape", value: "nullscape" }
             ]
         }
     }],
@@ -108,6 +109,12 @@ module.exports = {
                 value: 9,
                 match: /^(?:9|forsaken)$/i,
                 message: "https://i.imgur.com/PKgLDP7.gif"
+            },
+
+            {
+                value: 10,
+                match: /^(?:10|nullscape)$/i,
+                message: "https://i.imgur.com/g4wqL32.gif"
             }
         ]
 
