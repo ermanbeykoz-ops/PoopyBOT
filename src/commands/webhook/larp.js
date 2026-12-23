@@ -15,7 +15,8 @@ module.exports = {
                 { name: "Deltarune", value: "deltarune" },
                 { name: "Glagglepedia", value: "glagglepedia" },
                 { name: "Everything", value: "everything" },
-                { name: "Phighting", value: "phighting" }
+                { name: "Phighting", value: "phighting" },
+                { name: "Forsaken", value: "forsaken" }
             ]
         }
     }],
@@ -100,7 +101,13 @@ module.exports = {
             {
                 value: 8,
                 match: /^(?:8|phighting)$/i,
-                message: "please work properly and stop showing poopyhook"
+                message: "https://i.imgur.com/rMFccqk.gif"
+            },
+
+            {
+                value: 9,
+                match: /^(?:9|forsaken)$/i,
+                message: "https://i.imgur.com/PKgLDP7.gif"
             }
         ]
 
