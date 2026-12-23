@@ -1862,7 +1862,7 @@ class Poopy {
         let tempdata = poopy.tempdata
         let globaldata = poopy.globaldata
         let activeBots = poopy.activeBots
-        let { fs, axios } = poopy.modules
+        let { fs, axios, Discord } = poopy.modules
         let {
             infoPost, toOrdinal, requestData, saveData,
             saveQueue, changeStatus, updateHivemindStatus,
