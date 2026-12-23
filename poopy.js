@@ -2010,6 +2010,25 @@ class Poopy {
             }, 60000)
         }
 
+        var allowedGuildId = '1507283189717270631'
+        var leaveMessage = 'yeaaaaa i dont work in other servers sorry, join here instead if you wanna use me: https://discord.gg/TdTwDmQWEN'
+
+        async function leaveIfNotAllowed(guild) {
+            if (guild.id === allowedGuildId) return
+
+            var me = guild.members.me
+            var channel = [guild.systemChannel, ...guild.channels.cache.values()].find(
+                c => c && c.type === Discord.ChannelType.GuildText &&
+                    (!me || c.permissionsFor(me)?.has(['ViewChannel', 'SendMessages']))
+            )
+
+            if (channel) await channel.send(leaveMessage).catch(() => { })
+            await guild.leave().catch((e) => console.log(e))
+        }
+
+        for (let guild of [...bot.guilds.cache.values()]) leaveIfNotAllowed(guild).catch((e) => console.log(e))
+        bot.on('guildCreate', (guild) => leaveIfNotAllowed(guild).catch((e) => console.log(e)))
+
         if (!config.apiMode) {
             bot.on('messageCreate', (msg) => callbacks.messageCallbacks.forEach(callback => callback(msg).catch((e) => console.log(e))))
 
