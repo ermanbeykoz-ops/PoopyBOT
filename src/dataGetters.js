@@ -216,6 +216,7 @@ var dataGetters = {
             utdrJSON: 'utdr',
             glaggleJSON: 'glagglepedia',
             phightingJSON: 'phighting',
+            forsakenJSON: 'forsaken',
             eggphraseJSON: 'eggphrases',
             autoModJSON: 'automodFilter',
             emojiJSON: getEmojis
