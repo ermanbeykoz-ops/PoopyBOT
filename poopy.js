@@ -582,7 +582,8 @@ class Poopy {
                         [7]: [poopy.json.glaggleJSON],
                         [8]: [poopy.json.phightingJSON],
                         [9]: [poopy.json.forsakenJSON],
-                        [10]: [poopy.json.nullscapeJSON]
+                        [10]: [poopy.json.nullscapeJSON],
+                        [11]: [poopy.json.graceJSON]
                     }
 
                     var battlingValue = data.guildData[msg.guild.id].channels[msg.channel.id].battling
