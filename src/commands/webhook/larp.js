@@ -17,7 +17,8 @@ module.exports = {
                 { name: "Everything", value: "everything" },
                 { name: "Phighting", value: "phighting" },
                 { name: "Forsaken", value: "forsaken" },
-                { name: "Nullscape", value: "nullscape" }
+                { name: "Nullscape", value: "nullscape" },
+                { name: "Grace", value: "grace" }
             ]
         }
     }],
@@ -115,6 +116,12 @@ module.exports = {
                 value: 10,
                 match: /^(?:10|nullscape)$/i,
                 message: "https://i.imgur.com/g4wqL32.gif"
+            },
+
+            {
+                value: 11,
+                match: /^(?:11|grace)$/i,
+                messages: "https://i.imgur.com/Yq4wfIH.gif"
             }
         ]
 
