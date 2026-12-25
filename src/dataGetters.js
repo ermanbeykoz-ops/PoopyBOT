@@ -215,6 +215,7 @@ var dataGetters = {
             doopleyJSON: 'doopley',
             utdrJSON: 'utdr',
             glaggleJSON: 'glagglepedia',
+            graceJSON: 'grace',
             nullscapeJSON: 'nullscape',
             phightingJSON: 'phighting',
             forsakenJSON: 'forsaken',
